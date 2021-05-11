@@ -39,7 +39,7 @@
 | 人像 | 填写选年长的肖像照，正脸为佳。 | 谷歌图片 |  |
 | 性别 | 填写基因性别，以维基百科为准。 | 维基百科 |  |
 | 国籍 | 填写 `三位国家代码+🇨🇳emoji`，而不是诸如 CK、UK 等互联网网站后缀。正确范例如 `CHN🇨🇳` 参考[国家代码对照表 - 维基百科](https://zh.wikipedia.org/w/index.php?title=%E5%9B%BD%E5%AE%B6%E4%BB%A3%E7%A0%81%E5%AF%B9%E7%85%A7%E8%A1%A8&oldid=64195293)。 | 维基百科 |
-| H-Index 2020 | 填写学者的 H-Index（截止 2021 年），目前不用交叉验证，直接选用 [Webometrics](https://web.archive.org/web/20210414113611/http://www.webometrics.info/en/hlargerthan100) 中的即可。 | [Webometrics](https://web.archive.org/web/20210414113611/http://www.webometrics.info/en/hlargerthan100) |
+| H-Index-2020 | 填写学者的 H-Index（截止 2020 年），目前不用交叉验证，直接选用 [Webometrics](https://web.archive.org/web/20210414113611/http://www.webometrics.info/en/hlargerthan100) 中的即可。 | [Webometrics](https://web.archive.org/web/20210414113611/http://www.webometrics.info/en/hlargerthan100) |
 | 领域数据库 | 填写学者的研究领域，只填写一级学科和二级学科即可。参考 Wiki 或者 Cell 的分类框架。 | 谷歌学术 |
 | 机构数据库 | 填写学者（截止 2021 年）所属的研究机构、研究大学。 | Aminer、学者个人主页 |
 | 主页 | 填写学者的个人主页。 |  |
