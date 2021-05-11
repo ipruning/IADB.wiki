@@ -51,7 +51,7 @@
 
 | 元数据 | 信息源 | 机器自动化 | 信息收集规约 |
 |:---|:---|:---|:---|
-| 高被引论文 | 谷歌学术 | ❌ | 谷歌学术中前三篇，需用 Zotero 保存到 [Group 对应分类](https://www.zotero.org/groups/2924852/iadb_b_scholar1000)，然后用 APA 七版格式，由所选条目创造引文目录，粘贴到 Airtable 里。 |
+| 高被引论文 | 谷歌学术 | ❌ | 谷歌学术中前三篇，需用 Zotero 保存到 [Zotero Group 中的对应分类](https://www.zotero.org/groups/2924852/iadb_b_scholar1000)里，然后用 `APA 七版`引文格式。把所选 Zotero 条目创造引文目录，粘贴到 Airtable 里。 |
 | 高被引图书 | 谷歌学术 | ❌ | 谷歌学术中 `作者 + Book` 搜索，3 本，需用 Zotero 保存，并创建引文目录，粘贴到 Airtable 里。 |
 
 ### 3. 所获奖项
